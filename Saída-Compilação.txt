@@ -1,0 +1,20 @@
+﻿Recompilação iniciada...
+1>------ Recompilação total iniciada: Projeto: prj_DesafioPodcast, Configuração: Debug Any CPU ------
+C:\Users\Professor\Desktop\prj_DesafioPodcast\prj_DesafioPodcast\prj_DesafioPodcast.csproj restaurado (em 15 ms).
+1>C:\Users\Professor\Desktop\prj_DesafioPodcast\prj_DesafioPodcast\Program.cs(46,12,46,48): warning CS8600: Conversão de literal nula ou possível valor nulo em tipo não anulável.
+1>C:\Users\Professor\Desktop\prj_DesafioPodcast\prj_DesafioPodcast\Program.cs(49,12,49,48): warning CS8600: Conversão de literal nula ou possível valor nulo em tipo não anulável.
+1>C:\Users\Professor\Desktop\prj_DesafioPodcast\prj_DesafioPodcast\Program.cs(51,36,51,40): warning CS8604: Possível argumento de referência nula para o parâmetro 'nome' em 'Podcast.Podcast(string nome, string host)'.
+1>C:\Users\Professor\Desktop\prj_DesafioPodcast\prj_DesafioPodcast\Program.cs(51,42,51,46): warning CS8604: Possível argumento de referência nula para o parâmetro 'host' em 'Podcast.Podcast(string nome, string host)'.
+1>C:\Users\Professor\Desktop\prj_DesafioPodcast\prj_DesafioPodcast\Program.cs(66,23,66,41): warning CS8600: Conversão de literal nula ou possível valor nulo em tipo não anulável.
+1>C:\Users\Professor\Desktop\prj_DesafioPodcast\prj_DesafioPodcast\Program.cs(68,20,68,24): warning CS8600: Conversão de literal nula ou possível valor nulo em tipo não anulável.
+1>C:\Users\Professor\Desktop\prj_DesafioPodcast\prj_DesafioPodcast\Program.cs(69,24,69,28): warning CS8600: Conversão de literal nula ou possível valor nulo em tipo não anulável.
+1>C:\Users\Professor\Desktop\prj_DesafioPodcast\prj_DesafioPodcast\Program.cs(81,26,81,44): warning CS8600: Conversão de literal nula ou possível valor nulo em tipo não anulável.
+1>C:\Users\Professor\Desktop\prj_DesafioPodcast\prj_DesafioPodcast\Program.cs(90,41,90,59): warning CS8600: Conversão de literal nula ou possível valor nulo em tipo não anulável.
+1>C:\Users\Professor\Desktop\prj_DesafioPodcast\prj_DesafioPodcast\Program.cs(95,33,95,51): warning CS8600: Conversão de literal nula ou possível valor nulo em tipo não anulável.
+1>C:\Users\Professor\Desktop\prj_DesafioPodcast\prj_DesafioPodcast\Program.cs(99,57,99,63): warning CS8604: Possível argumento de referência nula para o parâmetro 'titulo' em 'Episodio.Episodio(int ordem, string titulo, int duracao)'.
+1>C:\Users\Professor\Desktop\prj_DesafioPodcast\prj_DesafioPodcast\Program.cs(100,45,100,54): warning CS8604: Possível argumento de referência nula para o parâmetro 'convidado' em 'void Episodio.AdiconarConvidados(string convidado)'.
+1>C:\Users\Professor\Desktop\prj_DesafioPodcast\prj_DesafioPodcast\Program.cs(105,25,105,43): warning CS8600: Conversão de literal nula ou possível valor nulo em tipo não anulável.
+1>prj_DesafioPodcast -> C:\Users\Professor\Desktop\prj_DesafioPodcast\prj_DesafioPodcast\bin\Debug\net6.0\prj_DesafioPodcast.dll
+1>Projeto de compilação pronto "prj_DesafioPodcast.csproj".
+========== Recompilar Tudo: 1 bem-sucedido, 0 falhou, 0 ignorado ===========
+========== Recriar começou em 21:48 e levou 01,222 segundos ==========
